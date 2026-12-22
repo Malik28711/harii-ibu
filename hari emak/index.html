@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8dce5">
+<title>Untuk Ibu Tercinta — Selamat Hari Ibu</title>
+<style>
+:root{--rose:#b84f72;--deep:#71334d;--pink:#f8dce5;--cream:#fff9f4;--gold:#d6ad69}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--deep);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at 20% 10%,#fff 0,transparent 28%),linear-gradient(145deg,#fff5f4,#f8dce5 55%,#f4e5d8);overflow-x:hidden}
+button{font:inherit}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:72px 20px 60px;position:relative;isolation:isolate}
+.eyebrow{letter-spacing:.28em;font:600 11px Arial,sans-serif;color:#9d6174;text-transform:uppercase}
+h1{font-size:clamp(2.7rem,8vw,6.5rem);line-height:.98;margin:18px 0;color:var(--rose);font-weight:normal;text-shadow:0 8px 30px #b84f7220}
+.subtitle{font-size:clamp(1rem,2vw,1.25rem);line-height:1.8;max-width:600px;color:#805368}
+.flower-mark{font-size:clamp(2.5rem,6vw,4.5rem);animation:sway 4s ease-in-out infinite;filter:drop-shadow(0 8px 8px #a54a5a22)}
+@keyframes sway{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(5deg) translateY(-9px)}}
+.scroll-hint{margin-top:35px;font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#a66b7d}
+.scroll-hint span{display:block;font-size:22px;margin-top:8px;animation:bob 1.5s infinite}
+@keyframes bob{50%{transform:translateY(7px)}}
+section{padding:75px 20px;position:relative}
+.section-title{text-align:center;font-size:clamp(2rem,4vw,3rem);font-weight:normal;color:var(--rose);margin:0 0 12px}
+.section-sub{text-align:center;color:#8d6675;line-height:1.7;margin:0 auto 36px;max-width:600px}
+.envelope-stage{perspective:1200px;display:flex;justify-content:center;padding:28px 0 10px}
+.envelope-wrap{width:min(360px,86vw);height:245px;position:relative;cursor:pointer;filter:drop-shadow(0 20px 25px #7d40502a);transition:transform .35s}
+.envelope-wrap:hover{transform:translateY(-6px) rotate(-1deg)}
+.envelope{position:absolute;inset:30px 0 0;background:#e9a9ba;border-radius:8px;overflow:visible}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#f4c5d0,#d985a0);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3;border-radius:8px}
+.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#d77e99,#f0b8c7);clip-path:polygon(0 100%,50% 43%,100% 100%);z-index:4;border-radius:0 0 8px 8px}
+.flap{position:absolute;left:0;right:0;top:0;height:145px;background:linear-gradient(135deg,#f8d5dd,#d987a0);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s cubic-bezier(.2,.7,.2,1);z-index:5;border-radius:8px 8px 0 0}
+.seal{position:absolute;z-index:7;left:50%;top:108px;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f5d8a0,#b88743);display:grid;place-items:center;color:#fff7e8;font-size:22px;box-shadow:0 3px 8px #7a4a3c44;transition:opacity .3s}
+.letter-paper{position:absolute;z-index:2;left:8%;width:84%;height:190px;top:12px;background:#fffdf8;border-radius:5px;padding:20px 14px;text-align:center;transition:transform 1s .25s;box-shadow:0 2px 10px #70414b22}
+.letter-paper strong{display:block;color:var(--rose);font-size:20px;font-weight:normal;margin:8px 0}
+.letter-paper small{font:10px Arial,sans-serif;letter-spacing:.15em;color:#a77987}
+.envelope-wrap.open .flap{transform:rotateX(180deg);z-index:1}
+.envelope-wrap.open .letter-paper{transform:translateY(-125px)}
+.envelope-wrap.open .seal{opacity:0}
+.tap-note{text-align:center;font:12px Arial,sans-serif;letter-spacing:.08em;color:#956879;margin-top:20px}
+.panel{max-width:760px;margin:25px auto 0;padding:clamp(24px,5vw,48px);background:#fffaf7d9;border:1px solid #fff;border-radius:24px;box-shadow:0 18px 60px #8d4c5d12;display:none;animation:riseIn .8s both}
+.panel.show{display:block}
+@keyframes riseIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.panel h3{text-align:center;color:var(--rose);font-size:28px;font-weight:normal;margin:0 0 22px}
+.letter-copy{font-size:17px;line-height:2;text-align:left;white-space:pre-line}
+.signature{text-align:right;color:var(--rose);font-style:italic;font-size:21px;margin-top:25px}
+.btn{border:0;border-radius:999px;padding:13px 23px;background:linear-gradient(135deg,#c96585,#a84468);color:white;cursor:pointer;box-shadow:0 8px 18px #a8446828;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 22px #a8446838}
+.btn.secondary{background:#fff;border:1px solid #e7bdc9;color:#a34d6b;box-shadow:none}
+.controls{text-align:center;margin-top:24px}
+.gift-card{max-width:680px;margin:auto;text-align:center;padding:35px 20px;background:#fff9f5c9;border:1px solid #fff;border-radius:24px}
+.gift{width:150px;height:130px;margin:24px auto 15px;position:relative;cursor:pointer;transform-style:preserve-3d;transition:transform .5s}
+.gift-base{position:absolute;bottom:0;left:15px;width:120px;height:85px;background:linear-gradient(110deg,#c85e7d,#e99ab0);border-radius:5px 5px 12px 12px;box-shadow:0 12px 18px #8e4d5d28}
+.gift-base:before{content:"";position:absolute;left:48px;width:24px;height:100%;background:#f4d59a}
+.gift-lid{position:absolute;top:32px;left:7px;width:136px;height:28px;border-radius:5px;background:linear-gradient(#e9a5b7,#bd5878);z-index:2;transition:transform .7s;transform-origin:left}
+.gift-lid:before{content:"";position:absolute;left:55px;top:0;width:25px;height:28px;background:#f4d59a}
+.bow{position:absolute;top:8px;left:52px;font-size:42px;z-index:3;transition:transform .7s}
+.gift.open .gift-lid{transform:translate(-20px,-48px) rotate(-25deg)}
+.gift.open .bow{transform:translateY(-55px) rotate(20deg);opacity:0}
+.gift-message{display:none;color:var(--rose);font-size:clamp(1.3rem,3vw,2rem);line-height:1.6;margin:25px auto 0;max-width:550px}
+.gift-message.show{display:block;animation:riseIn .8s both}
+.gallery{max-width:850px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.photo-card{background:#fff;padding:12px 12px 18px;border-radius:14px;box-shadow:0 10px 25px #8d4c5d12;transform:rotate(var(--tilt));transition:transform .3s}
+.photo-card:hover{transform:rotate(0) translateY(-5px)}
+.photo-frame{height:180px;border-radius:8px;background:linear-gradient(135deg,#f7dce4,#fff0e5);display:grid;place-items:center;overflow:hidden;color:#a76b7d;font-size:35px}
+.photo-frame img{width:100%;height:100%;object-fit:cover;display:none}
+.photo-card p{text-align:center;margin:12px 0 0;color:#8e5b70;font-size:14px}
+.photo-card input{width:100%;font:11px Arial,sans-serif;margin-top:12px;color:#986d7b}
+.music-box{max-width:620px;margin:auto;text-align:center;padding:30px;background:#fff9f5c9;border-radius:22px;border:1px solid #fff}
+.music-note{font-size:40px;display:inline-block;animation:music 1s ease-in-out infinite alternate}
+@keyframes music{to{transform:rotate(12deg) translateY(-5px)}}
+.music-status{font:12px Arial,sans-serif;color:#987183;margin:14px}
+footer{text-align:center;padding:55px 20px;background:#f0c5d1;color:#805064}
+footer .big{font-size:34px;color:#a34465;margin-bottom:12px}
+.petal{position:fixed;top:-30px;z-index:20;pointer-events:none;animation:fall linear forwards;opacity:.85}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(600deg);opacity:.1}}
+.float-heart{position:fixed;bottom:-30px;z-index:20;pointer-events:none;animation:floatUp linear forwards}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media(max-width:650px){.gallery{grid-template-columns:1fr 1fr}.photo-frame{height:145px}.hero{min-height:90vh}}
+@media(max-width:420px){.gallery{grid-template-columns:1fr}.photo-frame{height:190px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="flower-mark">🌷 ✿ 🌷</div>
+  <div class="eyebrow">sebuah halaman kecil, penuh cinta</div>
+  <h1>Selamat Hari Ibu</h1>
+  <p class="subtitle">Untuk <b> Emak </b> — terima kasih telah menjadi rumah, doa, dan kehangatan yang selalu ada.</p>
+  <div class="scroll-hint">Ada pesan khusus menanti di bawah<span>⌄</span></div>
+</header>
+
+<section id="surat">
+  <h2 class="section-title">Sebuah surat untuk emak</h2>
+  <p class="section-sub">pleasee buka amplopnyo siapo tau ado duet.</p>
+  <div class="envelope-stage">
+    <div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Buka amplop surat">
+      <div class="envelope">
+        <div class="letter-paper"><small>SURAT KECIL DARI HATI</small><strong>Untuk emak</strong><span>Dengan seluruh kasih sayang ❤️</span></div>
+        <div class="flap"></div><div class="seal">❤</div>
+      </div>
+    </div>
+  </div>
+  <p class="tap-note" id="tapNote">✧ KLIK AMPOP UNTUK MEMBUKA ✧</p>
+  <article class="panel" id="letterPanel">
+    <h3>Untuk Emak ❤️</h3>
+    <div class="letter-copy">Emak,
+
+Terima kasih untuk setiap doa yang tak pernah putus, kasih sayang yang tak pernah habis, dan kesabaran yang selalu emak kasih.
+
+Maaf jika alik belum selalu bisa membalas semua kebaikan emak. Mungkin kata “thank you banyak” tak akan pernah cukup untuk menggambarkan betapa berharganya emak.
+
+Semoga emak selalu diberi kesehatan, ketenangan, kebahagiaan, dan hari-hari yang dipenuhi hal baik. serta apotek emak lancar terus aamiin, Alek pengen terus belajar supaya bisa membuat emak bangga.
+
+Di mana pun alik berada, doa dan kasih sayang emak akan selalu menjadi tempat alik pulang.
+
+Selamat Hari Ibu. alik atif sayang emak, lebih dari yang bisa diungkapkan kata-kata. please meja baru </div>
+    <div class="signature">Dengan cinta,<br>Alik dan atif ❤️</div>
+    <div class="controls"><button class="btn secondary" id="closeLetter">Tutup surat</button></div>
+  </article>
+</section>
+
+<section id="kejutan">
+  <h2 class="section-title">Ada hadiah kecil untuk emak</h2>
+  <p class="section-sub">Buka kotaknya untuk menemukan pesan rahasia dari Anakmu.</p>
+  <div class="gift-card">
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="Buka kotak hadiah">
+      <div class="gift-base"></div><div class="gift-lid"></div><div class="bow">🎀</div>
+    </div>
+    <button class="btn" id="giftButton">Buka hadiah ✨</button>
+    <div class="gift-message" id="giftMessage">🌹 emak adalah salah satu hadiah terindah dalam hidup kami. Semoga senyum emak selalu hadir setiap hari. alik atif sayang emak ❤️</div>
+  </div>
+</section>
+
+<section id="kenangan">
+<div class="gallery">
+
+    <div class="photo-card">
+        <div class="photo-frame">
+            <img src="./foto/foto1.jpeg"
+                 alt="Foto Ibu 1"
+                 style="width:100%; height:220px; object-fit:cover; display:block;">
+        </div>
+    </div>
+
+    <div class="photo-card">
+        <div class="photo-frame">
+            <img src="./foto/foto2.jpeg"
+                 alt="Foto Ibu 2"
+                 style="width:100%; height:220px; object-fit:cover; display:block;">
+        </div>
+    </div>
+
+    <div class="photo-card">
+        <div class="photo-frame">
+            <img src="./foto/foto3.jpeg"
+                 alt="Foto Ibu 3"
+                 style="width:100%; height:220px; object-fit:cover; display:block;">
+        </div>
+    </div>
+
+</div>
+</section>
+
+<section id="musik">
+  <h2 class="section-title">lagu</h2>
+  <p class="section-sub">Putar nada lembut buatan halaman ini sebagai musik latar. Tidak perlu mengunduh lagu.</p>
+  <div class="music-box">
+    <div class="music-note">♫</div>
+    <p style="margin:12px 0;color:#8c5a70">Hanna montana</p>
+    <button class="btn" id="musicButton">▶ Putar musik</button>
+    <audio id="laguIbu" loop>
+    <source src="./musik/lagu.mp3" type="audio/mpeg">
+</audio>
+    <div class="music-status" id="musicStatus">Musik belum diputar</div>
+  </div>
+</section>
+
+<footer>
+  <div class="big">Untuk Emak 🌷</div>
+  <p>Dibuat dengan sepenuh hati oleh alik atif.</p>
+  <p style="margin-top:12px;font-size:13px">Selamat Hari Ibu · Terima kasih untuk cinta yang tak pernah selesai.</p>
+</footer>
+
+<script>
+const envelope=document.getElementById('envelope');
+const panel=document.getElementById('letterPanel');
+function toggleLetter(){
+  const opening=!envelope.classList.contains('open');
+  envelope.classList.toggle('open',opening);
+  panel.classList.toggle('show',opening);
+  document.getElementById('tapNote').textContent=opening?'✧ SURAT TERBUKA DENGAN CINTA ✧':'✧ KLIK AMPLOP UNTUK MEMBUKA ✧';
+  if(opening){setTimeout(()=>panel.scrollIntoView({behavior:'smooth',block:'center'}),350);burstHearts(12)}
+}
+envelope.addEventListener('click',toggleLetter);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleLetter()}});
+document.getElementById('closeLetter').addEventListener('click',()=>{envelope.classList.remove('open');panel.classList.remove('show');document.getElementById('tapNote').textContent='✧ KLIK AMPLOP UNTUK MEMBUKA ✧';envelope.scrollIntoView({behavior:'smooth',block:'center'})});
+
+const gift=document.getElementById('gift'),giftMessage=document.getElementById('giftMessage'),giftButton=document.getElementById('giftButton');
+function openGift(){const opened=gift.classList.toggle('open');giftMessage.classList.toggle('show',opened);giftButton.textContent=opened?'Hadiah terbuka ❤️':'Buka hadiah ✨';if(opened)burstHearts(22)}
+gift.addEventListener('click',openGift);
+gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
+giftButton.addEventListener('click',openGift);
+
+document.querySelectorAll('.photo-card input').forEach(input=>{
+ input.addEventListener('change',()=>{
+  const file=input.files&&input.files[0];if(!file)return;
+  if(!file.type.startsWith('image/'))return;
+  const frame=input.parentElement.querySelector('.photo-frame');
+  const img=frame.querySelector('img'),placeholder=frame.querySelector('span');
+  const url=URL.createObjectURL(file);img.src=url;img.style.display='block';placeholder.style.display='none';
+ });
+});
+
+// A gentle original melody generated in the browser; starts only after a user click.
+let audioContext=null,melodyTimer=null,noteIndex=0;
+const notes=[261.63,329.63,392,329.63,293.66,349.23,440,392,261.63,329.63,392,523.25,440,392,329.63,293.66];
+function playNote(){
+ if(!audioContext)return;
+ const freq=notes[noteIndex%notes.length];noteIndex++;
+ const osc=audioContext.createOscillator(),gain=audioContext.createGain();
+ osc.type='sine';osc.frequency.value=freq;
+ gain.gain.setValueAtTime(.0001,audioContext.currentTime);
+ gain.gain.exponentialRampToValueAtTime(.055,audioContext.currentTime+.08);
+ gain.gain.exponentialRampToValueAtTime(.0001,audioContext.currentTime+.85);
+ osc.connect(gain);gain.connect(audioContext.destination);osc.start();osc.stop(audioContext.currentTime+.9);
+}
+const musicButton=document.getElementById('musicButton'),musicStatus=document.getElementById('musicStatus');
+const laguIbu = document.getElementById('laguIbu');
+async function toggleMusic(){
+
+    if (laguIbu.paused) {
+
+        try {
+            await laguIbu.play();
+
+            musicButton.textContent = "⏸ Jeda musik";
+            musicStatus.textContent = "Musik sedang diputar 🎵";
+
+        } catch (error) {
+
+            musicStatus.textContent = "Musik gagal diputar. Periksa file MP3.";
+
+            console.error(error);
+        }
+
+    } else {
+
+        laguIbu.pause();
+
+        musicButton.textContent = "▶ Putar musik";
+        musicStatus.textContent = "Musik dijeda";
+    }
+}
+musicButton.addEventListener('click',toggleMusic);
+function burstHearts(count){for(let i=0;i<count;i++)setTimeout(createHeart,i*65)}
+function createHeart(){
+ const el=document.createElement('span');el.className='float-heart';el.textContent=['♡','♥','💗'][Math.floor(Math.random()*3)];
+ el.style.left=Math.random()*100+'vw';el.style.fontSize=(14+Math.random()*22)+'px';el.style.animationDuration=(4+Math.random()*4)+'s';
+ document.body.appendChild(el);setTimeout(()=>el.remove(),8500);
+}
+function createPetal(){
+ const el=document.createElement('span');el.className='petal';el.textContent=['🌸','🌷','✿'][Math.floor(Math.random()*3)];
+ el.style.left=Math.random()*100+'vw';el.style.fontSize=(12+Math.random()*15)+'px';el.style.animationDuration=(8+Math.random()*8)+'s';el.style.setProperty('--drift',(Math.random()*180-90)+'px');
+ document.body.appendChild(el);setTimeout(()=>el.remove(),17000);
+}
+setInterval(createPetal,850);
+setInterval(()=>{if(Math.random()>.45)createHeart()},1900);
+</script>
+</body>
+</html>
